@@ -1,0 +1,199 @@
+
+/* Réinitialisation */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* En-tête */
+header {
+    background: #123b70;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 35px;
+    letter-spacing: 3px;
+}
+
+header p {
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+header span {
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+/* Contenu principal */
+main {
+    width: 95%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.intro, .bilan {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.intro h2, .bilan h2 {
+    color: #123b70;
+    margin-bottom: 10px;
+}
+
+.regles {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+}
+
+.regles span {
+    background: #e0edff;
+    color: #123b70;
+    padding: 9px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Tableau */
+.table-container {
+    overflow-x: auto;
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 700px;
+}
+
+th {
+    background: #123b70;
+    color: white;
+    padding: 14px 10px;
+}
+
+td {
+    padding: 12px 10px;
+    text-align: center;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+td:first-child {
+    text-align: left;
+    font-weight: bold;
+}
+
+tbody tr:hover {
+    background: #f1f7ff;
+}
+
+input {
+    width: 85px;
+    padding: 9px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: 2px solid #3b82f6;
+    border-color: #3b82f6;
+}
+
+.resultat {
+    font-weight: bold;
+    color: #123b70;
+}
+
+/* Résultat final */
+.resultat-final {
+    background: #eaf2ff;
+    border-radius: 10px;
+    text-align: center;
+    padding: 25px;
+    margin: 20px 0;
+}
+
+.resultat-final h3 {
+    font-size: 38px;
+    color: #123b70;
+    margin: 10px 0;
+}
+
+#statut {
+    font-weight: bold;
+}
+
+.infos {
+    margin: 15px 0;
+}
+
+/* Bouton */
+button {
+    background: #123b70;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #1d4e89;
+}
+
+/* Pied de page */
+footer {
+    background: #123b70;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    margin-top: 40px;
+}
+
+footer small {
+    color: #cbd5e1;
+}
+
+/* Téléphones et tablettes */
+@media screen and (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    main {
+        width: 94%;
+        margin: 18px auto;
+    }
+
+    .intro, .bilan {
+        padding: 18px;
+    }
+
+    .resultat-final h3 {
+        font-size: 30px;
+    }
+}

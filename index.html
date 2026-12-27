@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulateur UNIPRO - Génie Informatique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>UNIPRO</h1>
+        <p>Simulateur de moyenne universitaire</p>
+        <p>Créé par DIALLO Mamadou Aliou Développeur Débutant</p>
+        <span>L1 - Génie Informatique | Semestre 1</span>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h2>Calcul de tes moyennes</h2>
+            <p>Entre tes notes de devoir et d'examen pour chaque module.</p>
+            <div class="regles">
+                <span>Devoir : 40 %</span>
+                <span>Examen : 60 %</span>
+            </div>
+        </section>
+
+        <section class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Modules</th>
+                        <th>Coef.</th>
+                        <th>Devoir /20</th>
+                        <th>Examen /20</th>
+                        <th>Moyenne</th>
+                    </tr>
+                </thead>
+
+                <tbody id="modules">
+                    <tr data-coef="2">
+                        <td>Développement personnel</td>
+                        <td>2</td>
+                        <td><input type="number" class="devoir" min="0" max="20" step="0.25"></td>
+                        <td><input type="number" class="examen" min="0" max="20" step="0.25"></td>
+                        <td class="resultat">-</td>
+                    </tr>
+
+                    <tr data-coef="2">
+                        <td>Anglais</td>
+                        <td>2</td>
+                        <td><input type="number" class="devoir" min="0" max="20" step="0.25"></td>
+                        <td><input type="number" class="examen" min="0" max="20" step="0.25"></td>
+                        <td class="resultat">-</td>
+                    </tr>
+
+                    <tr data-coef="2">
+                        <td>Technique d'expression</td>
+                        <td>2</td>
+                        <td><input type="number" class="devoir" min="0" max="20" step="0.25"></td>
+                        <td><input type="number" class="examen" min="0" max="20" step="0.25"></td>
+                        <td class="resultat">-</td>
+                    </tr>
+
+                    <tr data-coef="4">
+                        <td>Architecture des ordinateurs</td>
+                        <td>4</td>
+                        <td><input type="number" class="devoir" min="0" max="20" step="0.25"></td>
+                        <td><input type="number" class="examen" min="0" max="20" step="0.25"></td>
+                        <td class="resultat">-</td>
+                    </tr>
+
+                    <tr data-coef="3">
+                        <td>Maintenance</td>
+                        <td>3</td>
+                        <td><input type="number" class="devoir" min="0" max="20" step="0.25"></td>
+                        <td><input type="number" class="examen" min="0" max="20" step="0.25"></td>
+                        <td class="resultat">-</td>
+                    </tr>
+
+                    <tr data-coef="3">
+                        <td>Algèbre</td>
+                        <td>3</td>
+                        <td><input type="number" class="devoir" min="0" max="20" step="0.25"></td>
+                        <td><input type="number" class="examen" min="0" max="20" step="0.25"></td>
+                        <td class="resultat">-</td>
+                    </tr>
+
+                    <tr data-coef="2">
+                        <td>Recherche opérationnelle</td>
+                        <td>2</td>
+                        <td><input type="number" class="devoir" min="0" max="20" step="0.25"></td>
+                        <td><input type="number" class="examen" min="0" max="20" step="0.25"></td>
+                        <td class="resultat">-</td>
+                    </tr>
+
+                    <tr data-coef="4">
+                        <td>Algorithme</td>
+                        <td>4</td>
+                        <td><input type="number" class="devoir" min="0" max="20" step="0.25"></td>
+                        <td><input type="number" class="examen" min="0" max="20" step="0.25"></td>
+                        <td class="resultat">-</td>
+                    </tr>
+
+                    <tr data-coef="4">
+                        <td>HTML</td>
+                        <td>4</td>
+                        <td><input type="number" class="devoir" min="0" max="20" step="0.25"></td>
+                        <td><input type="number" class="examen" min="0" max="20" step="0.25"></td>
+                        <td class="resultat">-</td>
+                    </tr>
+
+                    <tr data-coef="4">
+                        <td>Pack Office</td>
+                        <td>4</td>
+                        <td><input type="number" class="devoir" min="0" max="20" step="0.25"></td>
+                        <td><input type="number" class="examen" min="0" max="20" step="0.25"></td>
+                        <td class="resultat">-</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="bilan">
+            <h2>Résultat du semestre</h2>
+
+            <div class="resultat-final">
+                <p>Ta moyenne générale</p>
+                <h3 id="moyenne-generale">-- / 20</h3>
+                <p id="statut">En attente des notes</p>
+            </div>
+
+            <div class="infos">
+                <p>Total des coefficients : <strong>30</strong></p>
+                <p>Modules renseignés : <strong id="compteur">0 / 10</strong></p>
+            </div>
+
+            <button id="reset">Réinitialiser les notes</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Simulateur pédagogique UNIPRO</p>
+        <p>Projet réalisé en HTML, CSS et JavaScript</p>
+        <small>Outil non officiel, indépendant de l'administration UNIPRO.</small>
+        <small>Créé par DIALLO Mamadou Aliou Développeur Débutant</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
